@@ -1,0 +1,1 @@
+import{j as o}from"./index-BepRWQOM.js";function n({children:s,onPress:t,quiet:e=!1,erases:a=!1}){return o.jsx("button",{type:"button",className:"phone-press","data-quiet":e,"data-erases":a,onClick:t,children:s})}export{n as P};

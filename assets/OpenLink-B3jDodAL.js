@@ -1,0 +1,1 @@
+import{j as s}from"./index-BepRWQOM.js";function o({children:e,href:n,loud:a=!1}){return a?s.jsx("a",{className:"phone-press",href:n,children:e}):s.jsx("a",{className:"phone-plain-link",href:n,target:"_blank",rel:"noopener noreferrer",children:e})}export{o as O};

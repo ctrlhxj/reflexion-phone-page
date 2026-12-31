@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Text and its own style, nothing else: no script, picture or other address. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reflexion: privacy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 4rem;
+        font:
+          1.0625rem/1.6 system-ui,
+          sans-serif;
+        overflow-wrap: break-word;
+      }
+      h1 {
+        font-size: 1.75rem;
+        line-height: 1.25;
+      }
+      h2 {
+        margin-top: 2.25rem;
+        font-size: 1.25rem;
+        line-height: 1.3;
+      }
+      li {
+        margin: 0.5rem 0;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Reflexion: privacy</h1>
+    <p>Last updated December 30, 2026</p>
+    <p>
+      Reflexion is one person's own project: an app on their Mac for reviewing their investments,
+      and this web page, which shows the same on their iPhone. It has no server, no ads and no
+      tracking, and sells nothing.
+    </p>
+    <p>
+      If you are only looking: there is no sign in and no cookie, nothing is stored on your device,
+      and the sample is made up. GitHub hosts the page and
+      <a
+        href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages"
+        >records visitors' internet addresses</a
+      >; the project never sees them.
+    </p>
+
+    <h2>What it asks Google for</h2>
+    <ul>
+      <li>
+        The phone: <code>drive.appdata</code>, one hidden folder in Google Drive that belongs to
+        Reflexion, and no other file.
+      </li>
+      <li>
+        The Mac's backup, a separate sign in: <code>drive.file</code>, only the files Reflexion
+        made, and <code>openid</code> with <code>userinfo.email</code>, to show which account is
+        signed in.
+      </li>
+    </ul>
+
+    <h2>What is kept, and who can read it</h2>
+    <ul>
+      <li>
+        The phone's pages, in Google Drive: stocks and why they moved, what is owned, what it cost
+        and is worth, gains, tax, account names and planned trades. Encrypted on the Mac. Only the
+        Mac and the linked iPhone can read them; Google sees their sizes and times.
+      </li>
+      <li>
+        The phone's note to the Mac, encrypted the same way: when it was last there, its linking
+        code, up to three stocks it asks for and, with alerts on, the address Apple gave it.
+      </li>
+      <li>
+        The backup, in Google Drive: a copy of the Mac app's database each evening, what is owned
+        included, never passwords or keys. Google
+        <a href="https://support.google.com/drive/answer/10375054">encrypts it</a>, Reflexion does
+        not, so anyone who can sign in to that Google account can read it.
+      </li>
+      <li>
+        On the iPhone: the Google sign in and the last pages, encrypted, and choices about how it
+        looks. The camera only reads the linking code; no picture is kept or sent.
+      </li>
+    </ul>
+
+    <h2>Who else receives anything</h2>
+    <ul>
+      <li>
+        The page talks only to <code>www.googleapis.com</code> and
+        <code>oauth2.googleapis.com</code>, both Google's, and to GitHub for its own files.
+      </li>
+      <li>
+        Apple carries alerts, only once they are turned on. An alert says which stock moved and by
+        how much, with the newest headline about it; that a sale is near its last day; that a sign
+        in ended; or, after the close, how many stocks moved a lot, why the largest did, and what is
+        due that week. It never holds an amount of money. It is encrypted, so Apple cannot read it;
+        Apple sees that one was sent, when, and to which iPhone.
+      </li>
+      <li>
+        Claude, Anthropic's AI assistant, gets text only when the person copies it and sends it.
+        What they own is left out unless they turn it on, each time.
+      </li>
+    </ul>
+    <p>
+      What Reflexion reads from Google is used only to show these pages, send alerts, and keep and
+      restore backups. It is never sold, used for ads or used to train AI models, and goes to
+      nobody, except that an alert goes to the address Apple gave for it, and what the person copies
+      to Claude themselves.
+    </p>
+
+    <h2>How to remove it</h2>
+    <ul>
+      <li>
+        The phone's pages: on the Mac, Settings, Phone, Unlink. The Mac deletes them from Google
+        Drive as soon as it reaches Google, and the iPhone erases its copy the next time it opens
+        with a signal.
+      </li>
+      <li>Only the iPhone's copy: in its Settings, Clear this phone.</li>
+      <li>The backups: delete the folder <code>Reflexion/backups</code> in Google Drive.</li>
+    </ul>
+    <p>
+      Until then the pages stay, each replaced by its next version. Older backups go to the trash.
+    </p>
+
+    <h2>Changes and questions</h2>
+    <p>
+      If this changes, this page changes first, with a new date. Questions:
+      <a href="https://github.com/ctrlhxj/reflexion-phone-page/issues">open an issue on GitHub</a>.
+      Issues are public, so please leave out anything private.
+    </p>
+  </body>
+</html>

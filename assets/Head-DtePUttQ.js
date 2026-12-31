@@ -1,0 +1,1 @@
+import{j as s}from"./index-BepRWQOM.js";function r({title:n,children:e}){return s.jsxs(s.Fragment,{children:[s.jsx("img",{className:"phone-icon",src:"./icon-180.png",alt:"",width:"84",height:"84"}),s.jsx("h1",{children:n}),s.jsx("p",{children:e})]})}export{r as H};

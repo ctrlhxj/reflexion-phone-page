@@ -1,0 +1,1 @@
+import{a as r}from"./index-BepRWQOM.js";import{r as n}from"./clock-Cvul633B.js";function u(e=5e3){const[o,s]=r.useState(()=>n());return r.useEffect(()=>{const t=()=>{s(n())},c=setInterval(t,e);return document.addEventListener("visibilitychange",t),()=>{clearInterval(c),document.removeEventListener("visibilitychange",t)}},[e]),o}export{u};

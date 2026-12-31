@@ -1,0 +1,1 @@
+import{j as a}from"./index-BepRWQOM.js";import{W as j}from"./icons-I5ENkStp.js";function m({as:r="p",inline:s=!1,className:n,children:o,action:i,...x}){return a.jsxs(r,{...x,className:n?`jx-warn ${n}`:"jx-warn","data-inline":s||void 0,children:[a.jsx(j,{size:s?11:13,className:"jx-warn-icon"}),a.jsx("span",{children:o}),i]})}export{m as W};

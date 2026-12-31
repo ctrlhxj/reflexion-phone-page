@@ -1,0 +1,1 @@
+let a=null,n=null;const l=()=>a??new Date(Date.now()+(n??0)),i=()=>a!==null||n!==null;function o(t,e){const s=Date.parse(t??"");Number.isNaN(s)||(n=s-e)}function u(t){a=t}const c=4e4;export{c as A,o as h,i,l as r,u as s};

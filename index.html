@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Its own files and Google's two addresses, nothing else: no other script, face, picture or address. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://www.googleapis.com https://oauth2.googleapis.com; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="no-referrer" />
+    <!-- Search engines leave the page out. -->
+    <meta name="robots" content="noindex" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Reflexion" />
+    <title>Reflexion</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <!-- What iOS shows while the app opens from its icon, one for each iPhone's screen: `just phone-showcase` draws them. -->
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: light) and (device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/375x812x3-light.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: dark) and (device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/375x812x3-dark.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: light) and (device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/390x844x3-light.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: dark) and (device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/390x844x3-dark.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: light) and (device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/393x852x3-light.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: dark) and (device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/393x852x3-dark.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: light) and (device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/402x874x3-light.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: dark) and (device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/402x874x3-dark.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: light) and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2)"
+      href="./start/414x896x2-light.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: dark) and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2)"
+      href="./start/414x896x2-dark.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: light) and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/414x896x3-light.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: dark) and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/414x896x3-dark.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: light) and (device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/420x912x3-light.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: dark) and (device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/420x912x3-dark.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: light) and (device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/428x926x3-light.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: dark) and (device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/428x926x3-dark.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: light) and (device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/430x932x3-light.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: dark) and (device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/430x932x3-dark.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: light) and (device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/440x956x3-light.png"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      media="(prefers-color-scheme: dark) and (device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3)"
+      href="./start/440x956x3-dark.png"
+    />
+    <!-- The first frame's theme, before the page runs. -->
+    <script src="./first-frame.js"></script>
+    <script type="module" crossorigin src="./assets/index-CXE2eI5L.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-D8_b-Rn0.js">
+    <link rel="modulepreload" crossorigin href="./assets/index-BepRWQOM.js">
+    <link rel="modulepreload" crossorigin href="./assets/index-DA7dGJRi.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-I5ENkStp.js">
+    <link rel="modulepreload" crossorigin href="./assets/Warning-B7NBzM7y.js">
+    <link rel="modulepreload" crossorigin href="./assets/clock-Cvul633B.js">
+    <link rel="modulepreload" crossorigin href="./assets/Press-Bpfe_Lw7.js">
+    <link rel="modulepreload" crossorigin href="./assets/tied-B6XGYyFj.js">
+    <link rel="modulepreload" crossorigin href="./assets/looked-ajbf9nsQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/Sheet-DSryPfcV.js">
+    <link rel="modulepreload" crossorigin href="./assets/WordSheet-C90EM4Cm.js">
+    <link rel="modulepreload" crossorigin href="./assets/tone-DO9sf8Iw.js">
+    <link rel="modulepreload" crossorigin href="./assets/ranges-B4gRASJv.js">
+    <link rel="modulepreload" crossorigin href="./assets/says-Bh9p2p8X.js">
+    <link rel="modulepreload" crossorigin href="./assets/useClock-Bxpm2DG-.js">
+    <link rel="modulepreload" crossorigin href="./assets/Rows-Y1xjEJMs.js">
+    <link rel="modulepreload" crossorigin href="./assets/tickets-D2cjUREq.js">
+    <link rel="modulepreload" crossorigin href="./assets/Marks-rcZxcHp6.js">
+    <link rel="modulepreload" crossorigin href="./assets/SaleCard-DfyzQYdu.js">
+    <link rel="modulepreload" crossorigin href="./assets/newsItems-CCf0h6l7.js">
+    <link rel="modulepreload" crossorigin href="./assets/order-jV8jxFUR.js">
+    <link rel="modulepreload" crossorigin href="./assets/Head-DtePUttQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/address-B0eoSaCu.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-vaHy2qtC.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
