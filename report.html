@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- The closed frame of an old report (part/Report.tsx). What is written here stays under these rules: its own script,
+         style and pictures inside the file, and no address to talk to. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <title>Reflexion</title>
+  </head>
+  <body>
+    <script>
+      // Only in a frame, only a closed one (it has no origin), and only for the page around it.
+      if (parent !== self && self.origin === 'null') {
+        const page = new URL(location.href).origin
+        addEventListener('message', function take({ source, origin, data }) {
+          if (source !== parent || origin !== page || typeof data?.report !== 'string') return
+          removeEventListener('message', take)
+          // The same document, so the rules above hold for what is written.
+          document.open()
+          // Opening it anew dropped every listener, so this one comes after. A link never moves the frame: the page is
+          // told of it, and opens it in the browser.
+          addEventListener(
+            'click',
+            (event) => {
+              const to = event.target.closest?.('a[href], area[href]')?.getAttribute('href')
+              if (to == null || to.startsWith('#')) return
+              event.preventDefault()
+              parent.postMessage(to, page)
+            },
+            true,
+          )
+          document.write(data.report)
+          document.close()
+          // The tabs lie over the page's foot.
+          document.documentElement.style.paddingBottom = data.foot
+        })
+      }
+    </script>
+  </body>
+</html>

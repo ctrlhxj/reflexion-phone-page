@@ -1,1 +1,0 @@
-function i(n){const t=n.analysis;return t===null||t.state==="queued"?null:t.summary??null}function e(n,t){const s=n.facts[t];return s?.kind==="news"||s?.kind==="story"||s?.kind==="reddit_post"?s:void 0}function u(n){return n.kind==="news"?n.headline:n.title}export{e as i,i as s,u as t};

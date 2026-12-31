@@ -1,0 +1,1 @@
+import{j as l}from"./index-BepRWQOM.js";import{t as i}from"./tied-BWU-8X-3.js";function x({name:s,words:n,means:d,source:r}){return l.jsxs("div",{className:"phone-told",children:[l.jsx("small",{children:i(s)}),l.jsx("p",{children:i(n)}),d!=null&&l.jsx("p",{children:i(d)}),r!=null&&l.jsx("small",{children:i(r)})]})}export{x as T};

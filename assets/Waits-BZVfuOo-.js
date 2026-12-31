@@ -1,0 +1,1 @@
+import{j as o}from"./index-BepRWQOM.js";import{u as t}from"./words-BAp8nauL.js";function i({away:s}){const e=t();return o.jsx("p",{className:"phone-stock-note",role:"status",children:e.say(s?"The rest is not on this phone yet. It comes when Google Drive answers.":"Getting the rest from Google Drive.")})}export{i as W};

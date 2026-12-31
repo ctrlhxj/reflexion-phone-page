@@ -1,0 +1,1 @@
+import{a as o}from"./index-BepRWQOM.js";function c(s,t){const n=o.useSyncExternalStore(s.subscribe,s.read);return o.useEffect(()=>{s.open(t)},[s,t,n]),o.useSyncExternalStore(s.subscribe,()=>s.box(t))}export{c as u};
