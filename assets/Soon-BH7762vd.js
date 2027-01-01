@@ -1,0 +1,1 @@
+import{j as o}from"./index-BepRWQOM.js";import{N as r}from"./Waits-BxJq-Ra6.js";import{u as n}from"./words-DcpnlO3X.js";const e={portfolio:"Portfolio",stocks:"Stocks",news:"News"};function c({tab:s}){const t=n();return o.jsxs("main",{className:"phone-soon",children:[o.jsx("h1",{tabIndex:-1,children:t.say(e[s])}),o.jsx(r,{})]})}export{c as default};

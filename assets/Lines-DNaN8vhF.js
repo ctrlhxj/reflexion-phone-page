@@ -1,0 +1,1 @@
+import{j as r,a as n}from"./index-BepRWQOM.js";import{t as a}from"./tied-BunrFJgZ.js";function o({of:t}){return r.jsx(r.Fragment,{children:t.map((e,s)=>r.jsxs(n.Fragment,{children:[s>0&&r.jsx("br",{}),a(e)]},s))})}export{o as L};
